@@ -45,7 +45,7 @@ async Task<Unit> ServerResponseAsync((string, Action<string>) receive)
 
     await Task.Delay(TimeSpan.FromSeconds(3)); // You may do some jobs
 
-    endFunc(Encoding.UTF8.GetBytes("success")); // Send response
+    endFunc("success"); // Send response
     return default;
 }
 ```
