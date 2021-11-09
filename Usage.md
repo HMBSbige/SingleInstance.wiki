@@ -13,7 +13,7 @@ if(singleInstance.TryStartSingleInstance())
 }
 else
 {
-    // There is another program register as same 'identifier'
+    // There is another program register as same the identifier
 }
 
 if(singleInstance.IsFirstInstance)
